@@ -52,7 +52,7 @@ Altium, LTspice, Fusion 360, QuestaSim, e2 studio, Logic Analyzers, Oscilloscope
 
 ## Contact
 
-- **Email**: singlat@purdue.edu
+- **Email**: tanmaysingla22@gmail.com
 - **Phone**: +1 (765) 771-9582
 - **Location**: West Lafayette, Indiana, USA
 - **LinkedIn**: [linkedin.com/in/tanmay-singla/](https://linkedin.com/in/tanmay-singla/)
