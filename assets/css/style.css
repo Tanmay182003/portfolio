@@ -1951,7 +1951,7 @@ textarea.form-input::-webkit-resizer { display: none; }
 
 .stats-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 25px;
   margin-bottom: 40px;
 }
@@ -2434,3 +2434,6 @@ textarea.form-input::-webkit-resizer { display: none; }
     padding: 20px;
   }
 }
+/* stats grid: 3 per row on desktop, 2 on tablet, 1 on phone */
+@media (max-width: 900px) { .stats-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .stats-grid { grid-template-columns: 1fr; } }
